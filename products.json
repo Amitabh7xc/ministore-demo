@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "emoji": "🎧",
+    "description": "Premium noise-cancelling headphones",
+    "price": 79.99
+  },
+  {
+    "id": 2,
+    "name": "Smart Watch",
+    "emoji": "⌚",
+    "description": "Fitness tracking smartwatch",
+    "price": 199.99
+  },
+  {
+    "id": 3,
+    "name": "Laptop Backpack",
+    "emoji": "🎒",
+    "description": "Water-resistant laptop backpack",
+    "price": 49.99
+  },
+  {
+    "id": 4,
+    "name": "Portable Charger",
+    "emoji": "🔋",
+    "description": "20000mAh fast charging power bank",
+    "price": 34.99
+  },
+  {
+    "id": 5,
+    "name": "Bluetooth Speaker",
+    "emoji": "🔊",
+    "description": "360° surround sound speaker",
+    "price": 89.99
+  },
+  {
+    "id": 6,
+    "name": "Wireless Mouse",
+    "emoji": "🖱️",
+    "description": "Ergonomic wireless mouse",
+    "price": 29.99
+  }
+]

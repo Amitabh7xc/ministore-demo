@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MiniStore - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <h1 class="logo">🛍️ MiniStore</h1>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-btn" aria-label="Toggle theme">🌙</button>
+                <a href="cart.html" class="cart-link">
+                    <span class="cart-icon">🛒</span>
+                    <span id="cart-count" class="cart-badge">0</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+    <main class="container">
+        <section class="hero">
+            <h2>Welcome to MiniStore</h2>
+            <p>Discover amazing products at great prices</p>
+        </section>
+        <section class="products">
+            <h3>Featured Products</h3>
+            <div id="product-grid" class="product-grid">
+                <!-- Products loaded by script.js -->
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <p>&copy; 2025 MiniStore | Built with Jamstack on Cloudflare Pages</p>
+    </footer>
+    <script src="script.js"></script>
+    <script>
+        loadProducts();
+    </script>
+</body>
+</html>
